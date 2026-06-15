@@ -17,7 +17,7 @@ gem "font-awesome-sass", "~> 6.1"
 gem "simple_form", github: "heartcombo/simple_form"
 
 # IA & Stockage
-gem "ruby_llm", "~> 1.15"
+gem "ruby_llm", "~> 1.16"
 gem "cloudinary"
 gem "image_processing", "~> 1.2"
 
